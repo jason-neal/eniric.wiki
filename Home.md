@@ -1,0 +1,3 @@
+Welcome to the eniric wiki!
+
+It will be updated shortly...
