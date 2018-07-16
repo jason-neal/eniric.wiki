@@ -25,13 +25,13 @@ This script has been used to generate nIR RV precision values across the M-dwarf
 ##### NIRPS
  H-band centering, SNR 100, whole M-dwarf range 3500-4000 K
 
-    `aces_precision.py -t 2500, 2600, 2700, 2800, 2900, 3000, 3100, 3200, 3300, 3400, 3500, 3600, 3700, 3800, 3900, 4000 
-     -m 0.0, -l 5.0 --snr 100 -b Z Y J H K --ref H -r 60000 75000 80000 100000 -v 1.0 5.0 10.0`
+    aces_precision.py -t 2500, 2600, 2700, 2800, 2900, 3000, 3100, 3200, 3300, 3400, 3500, 3600, 3700, 3800, 3900, 4000 
+     -m 0.0, -l 5.0 --snr 100 -b Z Y J H K --ref H -r 60000 75000 80000 100000 -v 1.0 5.0 10.0
 
 ##### SPIRou
  Same as Figueira et al. 2016 but all spectra relative to a SNR of 100 in each respective bands.
 
-    `aces_precision.py -t 2600, 2900, 3500, 3900 -m 0.0, -l 4.5 --snr 100 -b Z Y J H K --ref self`
+    aces_precision.py -t 2600, 2900, 3500, 3900 -m 0.0, -l 4.5 --snr 100 -b Z Y J H K --ref self
 
 
 Remember: The parameter space is multiplicative so the runtime increases when increasing the number of values for each parameter.
