@@ -22,3 +22,21 @@ Will create the subsets of `my_telluric_model_H.txt` and `my_telluric_model_K.tx
 If the the band subset cannot be found the `my_telluric_model.txt` will be used as a fallback. 
 
 You can configure the location of and atmmodel to use in config.yaml.
+
+
+# Barycentric Motion
+To exclude wavelenght regions that will be affected by telluric lines at some point during the year you can extend out the telluric maskk.
+```
+new_mask = barycentric_shift(wav, tranmission, mask)
+```
+
+This extends the regions that are masked out, you can check that the mask continues to mask out deep lines like so...
+```
+assert np.all(transmission[mask] > 0.98)     # check old mask works
+assert np.all(transmission[new_mask] > 0.98) # Check new mask
+# More points should be zero in extended mask
+assert np.sum(new_mask) < np.sum(mask)
+```
+
+The fraction `(np.sum(new_mask) - np.sum(mask)) /np.sum(mask)` can also indicate the increase in masked out wavelenghts. 
+
