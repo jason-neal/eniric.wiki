@@ -1,0 +1,24 @@
+
+For ground-based observations it is important to understand the how the atmospheric absorption affects the Radial Velocity precision. Eniric does this in two senarios; masking out all wavelenght regions affected by telluric lines over adjusting for barycentric motion, or assuming perfect atmospheric correction, in which the variance of the photon noise is adjusted.   
+
+For this eniric contians a average telluric transmision model. It is an average model was created from weekly transmission spectra in 2014 simulated with the [TAPAS](https://cds-espri.ipsl.upmc.fr/tapas/) software ([Bertaux et al 2014](http://adsabs.harvard.edu/abs/2014A%26A...564A..46B)) as detailed in (Figueria et al. 2016).
+The main parmeters are
+- La Silla Observatory
+- airmass = 1.2 (z = 33.5 degrees)
+- R = 100,000
+- sampling = 10
+ 
+This average model that is used is availible at `data/atmmodel/Average_TAPAS_2014.txt`. It has 4 columns, wavelength (in namometers), transmission (between 0-1), std, mask (0 or 1). The mask is 0 for telluric lines deeper than 2%, 1 elsewhere. The std is the standandard deviation of the transmission across the year but is not used in deriving precision. 
+
+You may supply your own transmission atmospheric models if you wish., e.g. `my_telluric_model.txt`
+To make individual precision calculations faster this model can be split into the separate spectroscopic bands using the scrip ``eniric_script/split_atmmodels.py``, making smaller files to loa later, but taking up more disk space.
+
+e.g. 
+Use `split_atmmodes.py -h` to get the description of flags to use.
+```
+split_atmmodels.py My_telluric_model.txt -b H K 
+```
+Will create the subsets of `my_telluric_model_H.txt` and `my_telluric_model_K.txt` from `my_teluric_model.txt`. 
+If the the band subset cannot be found the `my_telluric_model.txt` will be used as a fallback. 
+
+You can configure the location of and atmmodel to use in config.yaml.
