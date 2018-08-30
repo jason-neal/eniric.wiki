@@ -28,7 +28,8 @@ Eniric makes use of `Starfish`s' `GridTools` to load the synthetic library PHOEN
     python setup.py build_ext --inplace
     python setup.py develop
 
-If are using Windows you will need to clone my fork of `Starfish` and checkout the `windows` branch 
+If are using Windows you will need to clone my fork of `Starfish` and checkout the `windows` branch
+
     git https://github.com/jason-neal/Starfish
     cd Starfish
     git checkout windows
