@@ -6,7 +6,7 @@ Welcome to the eniric wiki!
 Eniric is a Python 3.6+ software written to calculate the theoretical Radial Velocity precision of Near-InfraRed (NIR) Spectra. 
 Eniric is built upon the code initially used in [Figueria et al. 2016]() to analysis the precision of M-dwarf stars in the NIR, extending its ability to use any synthetic spectra from the PHOENIX-ACES and BT-Settl libraries, or user provided spectra, and making it easier/faster to use.
 
-To get started see the [installation instructions](https://github.com/jason-neal/eniric/wiki/Installation), or the basic usage.
+To get started see the [installation instructions](https://github.com/jason-neal/eniric/wiki/Installation), or the [basic usage](https://github.com/jason-neal/eniric/wiki/Basic-usage).
 
 ## Features:
 - [Spectral broadening](https://github.com/jason-neal/eniric/wiki/Broadening): 
