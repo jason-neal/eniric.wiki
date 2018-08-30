@@ -1,27 +1,46 @@
+To calculate the RV precision given a spectrum with `wavelength` and `flux` you can use the `rv_precsion` function
+```
+from eniric.Qcalculator import rv_precision
+rv = rv_precision(wavelength, flux)
+```
+or for the flux independant spectral `quality`
 
-### Deriving Precision
-To derive the full spectral quality and RV precision for a given spectrum without accounting for telluric lines on a given spectra you would do the following. 
-    
-    # This is still being implemented July 2018 
-    from eniric import RvPrecison
-    
-    wavelength, flux = ... # spectrum to determine precision for.
-    
-    # Initialize class with given spectra
-    precision = RvPrecision(wavelength, flux)
-   
-    # Derive spectra quality, Q
-    quality = precision.Q()
-    # Derive theoretical RV precision 
-    rv = precision.rv_prec()
+```
+from eniric.Qcalculator import quality
+q = quality(wavelength, flux)
+```
 
-    print("Q =", quality)
-    print("RV_1 =", rv)
+To apply a mask to the optimal pixel weights pass it as the 3rd argument.
+```
+rv = rv_precision(wavelength, flux, my_mask)
+```
+or 
+```
+rv = rv_precision(wavelength, flux, mask=my_mask)
+```
+Not suppling a mask or setting `mask=None` is equivalent to a mask of all `1`'s which will have no impact on the precision.
 
+To use the default telluric line model to apply masking:
+```
+from eniric.atmosphere import Atmosphere
+# Assuming K is the correct band, and you want to mask seasonal variation.
+atm = Atmosphere.from_band("K, bary=True)
+
+# Obtain closet telluric model values at the wavelength values (telluric mask is super sampled).
+atm = atm.at(wavelength)  
+
+# Boolean telluric line mask at 2% deep.
+rv2 = rv_precision(wavelength, flux, mask=atm.mask)
+
+# Perfect telluric correction mask.
+rv3 = rv_precision(wavelength, flux, mask=atm.transmission**2)
+```
+
+
+...
 As the presence of absorption lines in Earth's atmosphere blocks affects the spectral precision.
 There are two options to handle this. Complete masking of telluric lines within 30 km/s, reduction in spectral variance by the transmission spectrum.
 
-Two apply this to scenarios use the following...
 
 
 
