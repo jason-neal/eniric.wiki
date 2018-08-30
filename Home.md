@@ -10,7 +10,7 @@ Eniric is built upon the code initially used in [Figueria et al. 2016]() to anal
 
 
 ## Features:
-- Spectral broadening: 
+- [Spectral broadening](https://github.com/jason-neal/eniric/wiki/Broadening): 
    Allows for Rotational and Instrumental broadening of synthetic spectra given rotation speed `vsini` and resolution `R`.
 - [Atmospheric transmission](https://github.com/jason-neal/eniric/wiki/Atmospheric-Transmission) masking:
  Analysing the RV precision attainable under 3 conditions presented in [Figueria et al. 2016]().
