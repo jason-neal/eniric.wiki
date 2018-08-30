@@ -2,4 +2,6 @@
 
 Welcome to the eniric wiki!
 
-It will be updated shortly...
+*Eniric* can be used to calculate the theoretical (photon-noise limited) Radial Velocity precision of stellar spectra.
+
+To get started see the installation instructions, or the basic usage.
