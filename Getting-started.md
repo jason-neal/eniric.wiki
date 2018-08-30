@@ -1,28 +1,3 @@
-### Installation
-To install eniric try the following:
- 
-    git clone https://github.com/jason-neal/eniric
-    cd eniric
-    pip install requirements
-    python setup install
-
-or
-
-`pip install https://github.com/jason-neal/eniric`
-
-Eventually it should also be available on `pypi`.
-
-`pip install eniric`
-
-##### Starfish
-To calculate precision on the PHOENIX-ACES models using the `aces_precision.py` script you also need to install `Starfish`.
-This can be downloaded using the following commands, more info can be found [here](https://github.com/iancze/Starfish):
-   
-    git clone git@github.com:iancze/Starfish.git
-    cd Starfish
-    python setup.py build_ext --inplace
-    python setup.py develop
-
 
 ### Deriving Precision
 To derive the full spectral quality and RV precision for a given spectrum without accounting for telluric lines on a given spectra you would do the following. 
