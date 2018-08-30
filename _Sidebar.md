@@ -10,6 +10,8 @@
 
 [Atmosphere transmission](https://github.com/jason-neal/eniric/wiki/Atmospheric-Transmission)
 
+[Weights Masking]()
+
 Spectral libraries
 
 SNR scaling
