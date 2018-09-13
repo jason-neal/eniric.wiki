@@ -3,6 +3,7 @@ Eniric has been tested to work on both  **Linux** and **Windows**.
 
 ### Installation
 You can install `Eniric` by cloning the current `master` branch.
+
 It is recommended to use a `conda` or `virtualenv` environment.
 To use the most up-to-date packages install requirements from the `requirements.txt` file
 
