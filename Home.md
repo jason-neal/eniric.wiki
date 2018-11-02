@@ -3,10 +3,10 @@
 [![Codacy Badge](https://api.codacy.com/project/badge/Grade/24d3d525a79d4ae493de8c527540edef)](https://www.codacy.com/app/jason-neal/eniric?utm_source=github.com&utm_medium=referral&utm_content=jason-neal/eniric&utm_campaign=badger)
 [![PyPI version](https://badge.fury.io/py/eniric.svg)](https://badge.fury.io/py/eniric)
 
-Welcome to the eniric wiki!
+Welcome to the `eniric` wiki!
 
-Eniric is a Python 3.6+ software written to calculate the theoretical Radial Velocity precision of Near-InfraRed (NIR) Spectra. 
-Eniric is built upon the code initially used in [Figueria et al. 2016]() to analysis the precision of M-dwarf stars in the NIR, extending its ability to use any synthetic spectra from the PHOENIX-ACES and BT-Settl libraries, or user provided spectra, and making it easier/faster to use.
+`Eniric` is a Python 3.6+ software written to calculate the theoretical Radial Velocity precision of Near-InfraRed (NIR) Spectra. 
+`Eniric` is built upon the code initially used in [Figueria et al. 2016]() to analysis the precision of M-dwarf stars in the NIR, extending its ability to use any synthetic spectra from the PHOENIX-ACES and BT-Settl libraries, or user provided spectra, and making it easier/faster to use.
 
 To get started see the [installation instructions](https://github.com/jason-neal/eniric/wiki/Installation), or the [basic usage](https://github.com/jason-neal/eniric/wiki/Basic-usage).
 
@@ -14,12 +14,12 @@ To get started see the [installation instructions](https://github.com/jason-neal
 - [Spectral broadening](https://github.com/jason-neal/eniric/wiki/Broadening): 
    Allows for Rotational and Instrumental broadening of synthetic spectra given rotation speed `vsini` and resolution `R`.
 - [Atmospheric transmission](https://github.com/jason-neal/eniric/wiki/Atmospheric-Transmission) masking:
-    Analysing the RV precision attainable under 3 conditions presented in [Figueria et al. 2016]().
+    Analyzing the RV precision attainable under 3 conditions presented in [Figueria et al. 2016]().
     - No treatment of atmospheric transmission
     - Masking all regions affected by atmospheric absorption of a given % over the course of the year.
     - Assuming perfect telluric correction in which the variance of the measured flux is impacted.
 - Relative RV precision 
-   The RV precision are present relative to a specified SNR per pixel in the center of a photometric band. The default as usesd in the Figueira et al. 2016 is a SNR of 100 at the center of the J-band.
+   The RV precision are present relative to a specified SNR per pixel in the center of a photometric band. The default as used in the Figueira et al. 2016 is a SNR of 100 at the center of the J-band.
 - Re-sampling
    Allows for re-sampling of spectra to n pixels per FWHM. Default=3.
 - Photometric Band selection
