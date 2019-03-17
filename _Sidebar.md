@@ -1,21 +1,12 @@
-[Home](https://github.com/jason-neal/eniric/wiki)
+[Home](https://eniric.readthedocs.io/en/latest/index.html)
 
 [Installation](https://github.com/jason-neal/eniric/wiki/Installation)
 
-[Configuration](https://github.com/jason-neal/eniric/wiki/Configuration)
+[Configuration](https://eniric.readthedocs.io/en/latest/configuration.html)
 
-[Basic usage](https://github.com/jason-neal/eniric/wiki/Basic-usage)
+[Basic usage](https://eniric.readthedocs.io/en/latest/basic_usage.html)
 
-[Broadening](https://github.com/jason-neal/eniric/wiki/Broadening)
+[Broadening](https://eniric.readthedocs.io/en/latest/broadening.html)
 
-[Atmosphere transmission](https://github.com/jason-neal/eniric/wiki/Atmospheric-Transmission)
+[Atmosphere transmission](https://eniric.readthedocs.io/en/latest/telluric_correction.html)
 
-[Weights Masking]()
-
-Spectral libraries
-
-SNR scaling
-
-Library Precision
-
-Examples
